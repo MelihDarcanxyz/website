@@ -1,19 +1,19 @@
 metadata:
-  last_updated: '2026-11-30'
+  last_updated: '2026-12-10'
 papers:
   nJqH9sgAAAAJ:9yKSN-GCB0IC:
-    citations: 2
+    citations: 3
     title: 'CROssBARv2: A unified computational framework for heterogeneous biomedical data representation and LLM-driven exploration'
     year: '2026'
   nJqH9sgAAAAJ:qjMakFHDy7sC:
-    citations: 0
+    citations: 1
     title: 'HaNDF: Object-Conditioned Geometric Neural Hand Distance Fields'
     year: '2026'
   nJqH9sgAAAAJ:u-x6o8ySG0sC:
-    citations: 43
+    citations: 47
     title: 'OmniPath: integrated knowledgebase for multi-omics analysis'
     year: '2026'
   nJqH9sgAAAAJ:u5HHmVD_uO8C:
-    citations: 19
+    citations: 21
     title: "Protein language models for predicting drug\u2013target interactions: Novel approaches, emerging methods, and future directions"
     year: '2025'
